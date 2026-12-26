@@ -38,6 +38,10 @@ When your request calls for it, Claude may:
 
 Some guides mention outside products, such as email or SMS services. These are optional, need your own account and follow their own terms and prices.
 
+## Privacy
+
+Shadyy Inc receives and keeps none of your data. Read the [Privacy policy](https://github.com/shady-gif/shadyy-inc/blob/main/PRIVACY.md).
+
 ## Support
 
 [Open an issue](https://github.com/shady-gif/shadyy-inc/issues) for questions, bugs or security concerns.
