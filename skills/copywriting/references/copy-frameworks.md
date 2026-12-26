@@ -213,14 +213,12 @@ These are starting points. Fill every slot with specifics, and check the result 
 
 ### Feature-Heavy Page (Weak)
 
-```
 1. Hero
 2. Feature 1
 3. Feature 2
 4. Feature 3
 5. Feature 4
 6. CTA
-```
 
 This is a list, not a persuasive narrative.
 
@@ -228,7 +226,6 @@ This is a list, not a persuasive narrative.
 
 ### Varied, Engaging Page (Strong)
 
-```
 1. Hero with clear value prop
 2. Social proof bar (logos or stats)
 3. Problem/pain section
@@ -240,7 +237,6 @@ This is a list, not a persuasive narrative.
 9. Case study snippet
 10. FAQ
 11. Final CTA with guarantee
-```
 
 This tells a story and addresses objections.
 
@@ -248,14 +244,12 @@ This tells a story and addresses objections.
 
 ### Compact Landing Page
 
-```
 1. Hero (headline, subhead, CTA, image)
 2. Social proof bar
 3. 3 key benefits with icons
 4. Testimonial
 5. How it works (3 steps)
 6. Final CTA with guarantee
-```
 
 Good for ad landing pages where brevity matters.
 
@@ -263,7 +257,6 @@ Good for ad landing pages where brevity matters.
 
 ### Enterprise/B2B Landing Page
 
-```
 1. Hero (outcome-focused headline)
 2. Logo bar (recognizable companies)
 3. Problem section (business pain)
@@ -274,7 +267,6 @@ Good for ad landing pages where brevity matters.
 8. Case study with metrics
 9. ROI/value section
 10. Contact/demo CTA
-```
 
 Addresses enterprise buyer concerns.
 
@@ -282,7 +274,6 @@ Addresses enterprise buyer concerns.
 
 ### Product Launch Page
 
-```
 1. Hero with launch announcement
 2. Video demo or walkthrough
 3. Feature highlights (3-5)
@@ -290,7 +281,6 @@ Addresses enterprise buyer concerns.
 5. Early testimonials
 6. Launch pricing or early access offer
 7. CTA with urgency
-```
 
 Good for ProductHunt, launches, or announcements.
 

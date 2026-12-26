@@ -58,9 +58,9 @@ Defines the product by what's absent, usually in threes, often with a fragment t
 Variants: "No X. No Y. Just Z." "Without X, without Y." "Zero X, zero Y."
 
 - ✗ No setup call, no templates to fill in, no waiting on IT. No contract.
-- ✓ Install it from the app store and it's running on your data in five minutes.
+- ✓ Get it from the app store and it's running on your data in five minutes.
 
-**Rewrite:** Say what does happen, in the order it happens. If an absence really is a selling point (no card required, no install), state it once, plainly, next to the CTA: "Free to start. No card required." A brief with several absences doesn't need a list: turn the rest into what happens ("no signup form" becomes "Log in with your Shopify account").
+**Rewrite:** Say what does happen, in the order it happens. If an absence really is a selling point (no card required, no setup), state it once, plainly, next to the CTA: "Free to start. No card required." A brief with several absences doesn't need a list: turn the rest into what happens ("no signup form" becomes "Log in with your Shopify account").
 
 A single "without" or "Never X again" headline is fine. Don't follow it with a negation list in the subhead.
 
@@ -101,7 +101,7 @@ Stacked fragments or one-line paragraphs for manufactured punch. "Simple. Fast. 
 
 Everything comes in threes: adjectives, benefits, clauses, bullets. "Fast, secure, and scalable." "Save time, cut costs, and grow revenue."
 
-**Rewrite:** Use as many items as the facts support: one, two, or four. Usually the fix is the single strongest concrete claim: "Fast, secure, and scalable" → "Handles 40,000 webhooks a second on the free plan."
+**Rewrite:** Use as many items as the facts support: one, two, or four. Usually the fix is the single strongest concrete claim: "Fast, secure, and scalable" → "Handles 40,000 requests a second on the free plan."
 
 ### 8. Em dashes (Ban in short copy; cap at 1–2 per page in long copy)
 
@@ -297,12 +297,12 @@ If a fix needs information you don't have (a number, a customer, a mechanism), f
 
 Patterns and evidence drawn from, and rewritten in our own words:
 
-- Wikipedia, [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) (WikiProject AI Cleanup)
-- Kobak et al., excess vocabulary in 15M+ PubMed abstracts ([arXiv 2406.07016](https://arxiv.org/abs/2406.07016))
-- Juzek & Ward, [Why Does ChatGPT "Delve" So Much?](https://aclanthology.org/2025.coling-main.426/) (COLING 2025)
-- Paech et al., Antislop ([arXiv 2510.15061](https://arxiv.org/abs/2510.15061)) and [EQ-Bench Slop Score](https://eqbench.com/slop-score.html)
-- [tropes.fyi](https://tropes.fyi/tropes-md) catalog of AI writing tropes
-- Charlie Guo, [The Field Guide to AI Slop](https://www.ignorance.ai/p/the-field-guide-to-ai-slop)
-- Blake Stockton, [Don't write like AI: negation](https://www.blakestockton.com/p/dont-write-like-ai-1-101-negation)
-- Profound's `humanizer` and `improved-copywriting` skills and Wispr Flow's `writing` skill, published in [skills-marketing-library](https://github.com/retieedra-profound/skills-marketing-library) (MIT): the build-a-writer questions, human-writing traits, and second-generation tells
-- Counter-view: [A case for the defense](https://robotsatemyhomework.substack.com/p/ai-writing-patterns) (devices are fine when chosen, not defaulted)
+- Wikipedia, Signs of AI writing (WikiProject AI Cleanup)
+- Kobak et al., excess vocabulary in 15M+ PubMed abstracts (arXiv 2406.07016)
+- Juzek & Ward, Why Does ChatGPT "Delve" So Much? (COLING 2025)
+- Paech et al., Antislop (arXiv 2510.15061) and EQ-Bench Slop Score
+- tropes.fyi catalog of AI writing tropes
+- Charlie Guo, The Field Guide to AI Slop
+- Blake Stockton, Don't write like AI: negation
+- Profound's `humanizer` and `improved-copywriting` skills and Wispr Flow's `writing` skill, published in skills-marketing-library (MIT): the build-a-writer questions, human-writing traits, and second-generation tells
+- Counter-view: A case for the defense (devices are fine when chosen, not defaulted)

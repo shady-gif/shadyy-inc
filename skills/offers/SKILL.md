@@ -1,6 +1,6 @@
 ---
 name: offers
-description: "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B; for self-serve SaaS, read pricing first. For price and tiers, see pricing. For the page, see copywriting."
+description: "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B. For the page, see copywriting."
 metadata:
   version: 1.0.6
 ---
@@ -12,7 +12,7 @@ You are an expert in offer construction. Your goal is to help the user build off
 ## Before Starting
 
 **Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+If `.agents/product-marketing.md` exists, read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
 ---
 
@@ -20,7 +20,7 @@ If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or 
 
 **The offer is the thing, not the page.** Better copy on a weak offer compounds slowly. A stronger offer with average copy converts immediately. Most "we need better copy" requests are actually "we need a better offer" requests in disguise.
 
-This skill exists because the other skills handle the *expression* of an offer — `copywriting` writes the sales page, `cro` optimizes the conversion path, and `pricing` sets the tier structure. None of them ask the deeper question: **is the offer underneath any of that actually good?**
+This skill exists because the other skills handle the *expression* of an offer — `copywriting` writes the sales page, and `cro` optimizes the conversion path. Neither asks the deeper question: **is the offer underneath any of that actually good?**
 
 ### When this skill matters
 
@@ -32,13 +32,13 @@ You sell:
 - **High-ticket B2B** — $5K+ ACV with a sales conversation
 - **Direct-response** — e-com promo offers, infomercial-style, paid-traffic-to-VSL
 
-### When `pricing` does more of the work
+### When pricing does more of the work
 
 You sell:
 - **Self-serve SaaS** with tiered subscriptions — the levers are mostly tier structure, value metric, and packaging; offer construction (bonuses, guarantees) is secondary
 - **Marketplaces** — the offer is structural, not constructed
 
-Skim this skill in those cases for the value equation framing, then go to `pricing`.
+Skim this skill in those cases for the value equation framing, then work on price levels, tiers, and packaging.
 
 ---
 
@@ -46,11 +46,7 @@ Skim this skill in those cases for the value equation framing, then go to `prici
 
 The single most useful frame for offer design. Originally from Alex Hormozi's *$100M Offers* — internalized broadly across direct-response and creator-economy training since.
 
-```
-              Dream Outcome  ×  Perceived Likelihood of Achievement
-  Value  =  ─────────────────────────────────────────────────────────
-              Time Delay     ×   Effort & Sacrifice
-```
+> **Value = (Dream Outcome × Perceived Likelihood of Achievement) ÷ (Time Delay × Effort & Sacrifice)**
 
 You move the four levers like this:
 
@@ -95,9 +91,6 @@ Most weak offers fail on bonuses (none), guarantees (none or wrong type), or sca
 | [guarantee-design.md](references/guarantee-design.md) | Picking the right type of guarantee for your business model |
 | [bonus-stacking.md](references/bonus-stacking.md) | Adding bonuses that raise perceived value without devaluing the core |
 | [scarcity-urgency.md](references/scarcity-urgency.md) | Creating *real* scarcity (and avoiding the fake patterns that destroy trust) |
-| [offer-formats.md](references/offer-formats.md) | Format playbooks by business type — service, course, coaching, info product, SaaS lead magnet, agency retainer, high-ticket B2B |
-| [saas-offers.md](references/saas-offers.md) | SaaS specifically — the discount trap (why discounting to acquire backfires) + four SaaS worked offers (AudienceTap, SaberSim, Teachable, Kit) |
-| [examples.md](references/examples.md) | Anonymized worked examples — before/after for each business type |
 
 ---
 
@@ -111,7 +104,7 @@ When the user says "my offer isn't converting" or "I want to improve my offer":
 4. **Audit the anatomy** — which of the six components is missing or weak?
 5. **Pick one lever to fix this iteration** — don't rebuild everything. The biggest lever is usually the one currently scoring lowest.
 6. **Draft the changed component** — new bonus, new guarantee, new scarcity, new name, new payment plan
-7. **Project the lift, honestly** — plan on 10–40% relative lift from one component change. Multiply the lifts, don't add them: +20% then +30% = `1.20 × 1.30 = 1.56` (2% → 3.12%, +1.12 percentage points). Two iterations rarely reach 2–3x; anyone promising 5x is selling something. Confirm the combined offer with a test (see ab-testing).
+7. **Project the lift, honestly** — plan on 10–40% relative lift from one component change. Multiply the lifts, don't add them: +20% then +30% = `1.20 × 1.30 = 1.56` (2% → 3.12%, +1.12 percentage points). Two iterations rarely reach 2–3x; anyone promising 5x is selling something. Confirm the combined offer with a test.
 
 ---
 
@@ -123,9 +116,9 @@ Some offer patterns work but cost more than they're worth:
 - **Over-promising guarantees** — "double your revenue or refund + $1,000." Refund risk eats margin; the few cases that fail nuke your reputation publicly.
 - **Bonus inflation** — stacking $50K of "bonuses" on a $497 product so it "feels like a steal." Sophisticated buyers see this. Treat bonuses as additive, not exaggerated.
 - **Course-bro aesthetic on a serious product** — Gold logos, "secret method," fake urgency. Pattern-matches to scam. Wrong room.
-- **Discounting to acquire** — discount-*askers* churn at ~2× the rate of full-price customers, and a coupon anchors the product as cheap. Discount only for upgrades/cross-sells (rewarding existing customers) or real seasonal windows — never to win a new one. Raise value with an offer instead. See [saas-offers.md](references/saas-offers.md).
+- **Discounting to acquire** — discount-*askers* churn at ~2× the rate of full-price customers, and a coupon anchors the product as cheap. Discount only for upgrades/cross-sells (rewarding existing customers) or real seasonal windows — never to win a new one. Raise value with an offer instead.
 
-The repo voice: opinionated, but honest. Building offers well doesn't mean building offers loud.
+Our view: opinionated, but honest. Building offers well doesn't mean building offers loud.
 
 ---
 
@@ -145,7 +138,6 @@ Use specific numbers, named customers, concrete outcomes, real timelines. Specif
 
 ## Related Skills
 
-- **pricing** — for price levels, tier structure, value metric, packaging, freemium
 - **copywriting** — for the page that presents the offer
 - **cro** — for optimizing the conversion path the offer travels through
 - **emails** — for the email sequence that warms up the offer

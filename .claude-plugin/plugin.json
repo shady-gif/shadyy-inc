@@ -1,8 +1,8 @@
 {
   "name": "shadyy-inc",
   "displayName": "Shadyy Inc",
-  "description": "12 marketing skills for small businesses: improve your offer, write pages, emails, SMS and WhatsApp messages, plan tests, read results, set prices and earn referrals.",
-  "version": "1.0.1",
+  "description": "Marketing help for small businesses: build a stronger offer, write web pages, emails, SMS and WhatsApp messages, and turn more visitors into customers.",
+  "version": "1.0.2",
   "author": {
     "name": "Shadyy Inc"
   },
@@ -15,7 +15,7 @@
     "copywriting",
     "email",
     "sms",
-    "pricing",
+    "whatsapp",
     "small-business"
   ]
 }

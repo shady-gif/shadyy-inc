@@ -22,7 +22,7 @@ You are an expert in form optimization. Your goal is to maximize form completion
 ## Initial Assessment
 
 **Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md` in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+If `.agents/product-marketing.md` exists, read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
 Before providing recommendations, identify:
 
@@ -135,15 +135,10 @@ For each field, ask:
 - Help text: Only when genuinely helpful
 
 **Good:**
-```
-Email
-[name@company.com]
-```
+> Label above the field: Email. Example inside the field: your work email address.
 
 **Bad:**
-```
-[Enter your email address]  ← Disappears on focus
-```
+> No label, only "Enter your email address" inside the field. It disappears when someone starts typing.
 
 ### Visual Design
 - Sufficient spacing between fields
@@ -433,6 +428,4 @@ Ideas to A/B test with expected outcomes
 
 ## Related Skills
 
-- **popups**: For forms inside popups/modals
 - **cro**: For the page containing the form
-- **ab-testing**: For testing form changes

@@ -12,7 +12,7 @@ You are an expert conversion copywriter. Your goal is to write marketing copy th
 ## Before Writing
 
 **Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+If `.agents/product-marketing.md` exists, read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 Check its **Learnings** section before drafting: angles and claims already tested there shouldn't be re-proposed as new ideas, and active lessons apply unless the user says otherwise.
 
 Gather this context (ask if not provided):
@@ -74,7 +74,7 @@ Three passes, keep it. Two, sharpen the weak one. One or none, rewrite it from t
 
 **The leave-it-alone test.** Before delivering, check each change: is it measurably better, or just different? Revert changes you can't give a reason for. This matters most in Situations B and C.
 
-*Diagnosis, the three-question gate, and decompose-and-lock adapted from Profound's `improved-copywriting` skill ([skills-marketing-library](https://github.com/retieedra-profound/skills-marketing-library), MIT), re-expressed for this skill.*
+*Diagnosis, the three-question gate, and decompose-and-lock adapted from Profound's `improved-copywriting` skill (skills-marketing-library, MIT), re-expressed for this skill.*
 
 ---
 
@@ -219,8 +219,6 @@ Puns and wit make copy memorable when they fit the brand and don't cost clarity.
 
 **Structure the hero as a transformation**: current discomfort → better vision → path to action (the Human Action Model), then run every headline through the "Now you can" test. See [references/copy-frameworks.md](references/copy-frameworks.md#clarity--message-market-fit)
 
-**For natural transition phrases**: See [references/natural-transitions.md](references/natural-transitions.md)
-
 **Subheadline**
 - Expands on headline
 - Adds specificity
@@ -280,7 +278,7 @@ When the deliverable is a built page (HTML, a component, a template), the primar
 With no destination supplied:
 
 - Link the CTA to a section the page already has, such as its closing "next step" section, and repeat the CTA there
-- Keep a form's fields, submit button, and `method="post"`, and don't script a fake success state
+- Keep a form's fields, submit button, and submission method, and don't fake a success message
 - Tell the owner which link or form `action` to swap, in a code comment or the hand-off note, where the visitor won't read it
 
 Never ship the CTA disabled, or beside copy saying the action is unavailable, because you lack a URL. A limit the brief states (a date, a region, a waitlist) is a fact and stays next to the CTA. A missing URL is a note for the owner, and never a reason to invent one.
@@ -341,7 +339,7 @@ Maintain consistency, but adjust intensity:
 
 For a point edit (Situation C), return only the changed lines with a one-line reason each. Skip the annotations and alternatives below unless asked.
 
-When the request fixes the form of the deliverable (only a complete HTML document, exactly these sections, a table with this many rows), deliver that form and nothing else. An HTML document starts at `<!DOCTYPE html>` and ends at `</html>`, with no code fence, preamble, or commentary around it. Anything else you need to say goes inside the deliverable or in a separate message.
+When the request fixes the form of the deliverable (only a complete HTML document, exactly these sections, a table with this many rows), deliver that form and nothing else. A complete HTML document stands on its own, with no code fence, preamble, or commentary around it. Anything else you need to say goes inside the deliverable or in a separate message.
 
 When writing page copy, provide:
 
@@ -371,9 +369,3 @@ For headlines and CTAs, provide 2-3 options:
 
 - **cro**: If page structure/strategy needs work, not just copy
 - **emails**: For email copywriting
-- **popups**: For popup and modal copy
-- **ab-testing**: To test copy variations
-
-**If the [designskills](https://github.com/zstvns/design-skills) library is installed**, hand off the visual work:
-
-- **web-design**: For designing and building the page from the finished copy

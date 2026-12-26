@@ -31,18 +31,16 @@ The features still matter — buyers want to know what they're getting — but t
 What's in. What's out. What's optional. Buyers buy clarity; ambiguity erodes perceived likelihood.
 
 Example scope statement:
-```
-Includes:
+**Includes:**
 - 90-day program with weekly live calls (recorded)
 - Private Slack with daily founder access
 - 12 fill-in-the-blank templates
 - 1 90-minute strategy session with a senior strategist
 
-Doesn't include:
+**Doesn't include:**
 - 1:1 calls outside the strategy session
 - Implementation of the work (you/your team does this; we coach)
 - Tools and software (you provide; we recommend specific stacks)
-```
 
 ### Match the depth to the buyer's stage of awareness
 

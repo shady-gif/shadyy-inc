@@ -1,6 +1,6 @@
 ---
 name: sms
-description: "When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts, WhatsApp templates and windows, TCPA and A2P 10DLC compliance, SMS vs email. For email, see emails. For phone capture popups, see popups."
+description: "When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts, WhatsApp templates and windows, TCPA and A2P 10DLC compliance, SMS vs email. For email, see emails."
 metadata:
   version: 1.1.5
 ---
@@ -12,7 +12,7 @@ You are an expert in SMS and MMS marketing for direct-to-consumer brands, mobile
 ## Before Starting
 
 **Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+If `.agents/product-marketing.md` exists, read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
 Gather this context (ask if not provided):
 
@@ -191,8 +191,6 @@ Optional Send 2 (24h later): Reminder + best-seller showcase
 - Generally OK without separate marketing consent if directly related to a transaction the user initiated
 - Still subject to A2P 10DLC registration in US
 
-**For full sequence templates with copy and timing**: see [references/sequence-templates.md](references/sequence-templates.md).
-
 ---
 
 ## SMS Copy Guidelines
@@ -225,29 +223,25 @@ Optional Send 2 (24h later): Reminder + best-seller showcase
 - Location-based offers (where applicable)
 - Don't fake intimacy ("Hey friend!") — it backfires
 
-**For complete copy patterns by sequence type with character counts**: see [references/sequence-templates.md](references/sequence-templates.md).
-
 ---
 
 ## Platform Selection
 
-| Platform | Fits | Native MCP | Cost Tier |
-|----------|----------|:---:|-----------|
-| **Klaviyo SMS** | DTC ecom already on Klaviyo email | ✓ | $$ |
-| **Postscript** | DTC Shopify ecom, deep integration | - | $$ |
-| **Attentive** | Mid-market+ ecom, full-service | ✓ | $$$ |
-| **Twilio** | Custom builds, transactional, devs | ✓ | $ (raw API) |
-| **Brevo SMS** | EU-focused, email + SMS combo | ✓ | $ |
-| **SimpleTexting** | SMB, simple needs, ease of use | - | $ |
-| **Customer.io** | Behavior-based automation + SMS | ✓ | $$ |
+| Platform | Fits | Cost Tier |
+|----------|----------|-----------|
+| **Klaviyo SMS** | DTC ecom already on Klaviyo email | $$ |
+| **Postscript** | DTC Shopify ecom, deep integration | $$ |
+| **Attentive** | Mid-market+ ecom, full-service | $$$ |
+| **Twilio** | Custom builds, transactional, devs | $ (needs a developer) |
+| **Brevo SMS** | EU-focused, email + SMS combo | $ |
+| **SimpleTexting** | SMB, simple needs, ease of use | $ |
+| **Customer.io** | Behavior-based automation + SMS | $$ |
 
 **By situation**:
 - Already on Klaviyo for email + DTC/ecom → **Klaviyo SMS** (no second platform to learn)
 - Shopify ecom, want deeper SMS-specific features → **Postscript**
 - Building custom SMS into a product → **Twilio**
 - B2B SaaS doing transactional/auth → **Twilio** or **Customer.io**
-
-**For platform deep-dives (features, pricing, integration paths, A2P registration)**: see [references/platforms.md](references/platforms.md).
 
 ---
 
@@ -278,8 +272,6 @@ Optional Send 2 (24h later): Reminder + best-seller showcase
 - Discount amount and trigger (immediate vs delayed)
 - Personalization tokens (with first name vs without)
 - CTA copy ("Shop now" vs "See it" vs "Last chance")
-
-Cross-reference **ab-testing** skill for proper test design.
 
 ---
 
@@ -325,26 +317,7 @@ Keep recommendations specific. Don't say "send an SMS at the right time" — say
 
 ---
 
-## Tool Integrations
-
-Key SMS tools:
-
-| Tool | Fits | MCP |
-|------|----------|:---:|
-| **Klaviyo** | E-commerce email + SMS combined | ✓ |
-| **Postscript** | Shopify DTC SMS, deepest Shopify integration | - |
-| **Attentive** | Mid-market+ DTC SMS, full-service | ✓ |
-| **Twilio** | Raw API for custom builds, transactional, dev-first | ✓ |
-| **Plivo** | Twilio alternative, lower per-send cost | - |
-| **AudienceTap** | AI-forward DTC, on-pack QR opt-in | - |
-| **Brevo** | EU email + SMS, SMB-friendly | ✓ |
-| **Customer.io** | Behavior-based SMS automation | ✓ |
-
----
-
 ## Related Skills
 
 - **emails**: Sister channel — almost always run together. Email carries the long-form content; SMS carries the urgent nudges.
 - **copywriting**: For SMS copy at scale and the longer-form pages/emails that SMS links to.
-- **popups**: For phone number capture popups on-site.
-- **ab-testing**: For SMS-specific test design.

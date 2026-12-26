@@ -16,14 +16,12 @@ Load the matching reference before drafting or auditing the relevant part of a s
 | User intent | Load | Covers |
 |---|---|---|
 | Build a welcome, lead nurture, re-engagement, or product onboarding flow | [sequence-templates.md](references/sequence-templates.md) | Sequence goals, timing, email order, and conversion actions |
-| Announce a price change to existing customers | [price-change-sequence.md](references/price-change-sequence.md) | Heads-up, reminder, effective-date templates, grandfathering branches, and billing checks |
-| Identify missing lifecycle emails or audit onboarding, retention, billing, usage, win-back, or campaigns | [email-types.md](references/email-types.md) | Email purposes, triggers, audiences, and the lifecycle audit checklist |
 | Write or edit individual emails within a sequence; improve CTA, personalization, or segmentation | [copy-guidelines.md](references/copy-guidelines.md) | Structure, tone, length, merge fields, dynamic content, and copy testing |
 
 ## Initial Assessment
 
 **Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+If `.agents/product-marketing.md` exists, read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
 Check its **Learnings** section before drafting: angles, offers, and formats already tested there shouldn't be re-proposed as new ideas, and active lessons apply unless the user says otherwise.
 
@@ -224,8 +222,6 @@ Key emails:
 - Industry news roundup
 - Pricing updates
 
-**For detailed email type reference**: See [references/email-types.md](references/email-types.md)
-
 ---
 
 ## Email Copy Guidelines
@@ -301,25 +297,21 @@ A corrected sequence that is accurate but has lost the draft's accurate specific
 When the request fixes the output ("only the corrected sequence," "return the four emails"), deliver those emails and nothing else: no change log, no list of what you removed, no notes after the last email. Anything else goes in a separate message.
 
 ### Sequence Overview
-```
-Sequence Name: [Name]
-Trigger: [What starts the sequence]
-Goal: [Primary conversion goal]
-Length: [Number of emails]
-Timing: [Delay between emails]
-Exit Conditions: [When they leave the sequence]
-```
+- **Sequence Name:** [Name]
+- **Trigger:** [What starts the sequence]
+- **Goal:** [Primary conversion goal]
+- **Length:** [Number of emails]
+- **Timing:** [Delay between emails]
+- **Exit Conditions:** [When they leave the sequence]
 
 ### For Each Email
-```
-Email [#]: [Name/Purpose]
-Send: [Timing]
-Subject: [Subject line]
-Preview: [Preview text]
-Body: [Full copy]
-CTA: [Button text] → [Link destination]
-Segment/Conditions: [If applicable]
-```
+- **Email [#]:** [Name/Purpose]
+- **Send:** [Timing]
+- **Subject:** [Subject line]
+- **Preview:** [Preview text]
+- **Body:** [Full copy]
+- **CTA:** [Button text] → [Link destination]
+- **Segment/Conditions:** [If applicable]
 
 ### Metrics Plan
 What to measure and benchmarks
@@ -340,27 +332,25 @@ What to measure and benchmarks
 
 ### Gmail Third-Party Send As Migration
 
-**Checked December 6, 2026:** [Google ends third-party "Send as" in January 2027](https://support.google.com/mail/answer/22370). Check whether any sequence depends on personal Gmail sending as a non-Google address. Google-hosted Gmail-to-Gmail identities and Workspace Send as remain supported. A sequence sent directly by an ESP through its own authenticated domain is outside this Gmail feature change.
+**Checked December 6, 2026:** Google ends third-party "Send as" in January 2027 (Gmail Help). Check whether any sequence depends on personal Gmail sending as a non-Google address. Google-hosted Gmail-to-Gmail identities and Workspace Send as remain supported. A sequence sent directly by an ESP through its own authenticated domain is outside this Gmail feature change.
 
-For affected senders, use the provider's native interface or a mail client/automation tool connected directly through the provider's supported SMTP/API, using its approved OAuth or SMTP credentials. Alternatively, intentionally migrate the domain to a Google-hosted Workspace mailbox/alias. Do not present adding external SMTP inside the retiring personal Gmail feature as the migration. [Google's transition guide](https://support.google.com/mail/answer/17101213) describes the supported options.
+For affected senders, use the provider's native interface or a mail client/automation tool connected directly through the provider's supported connection, using its approved sign-in. Alternatively, intentionally migrate the domain to a Google-hosted Workspace mailbox/alias. Do not present adding external SMTP inside the retiring personal Gmail feature as the migration. Google's transition guide in Gmail Help describes the supported options.
 
 Test From, Reply-To, replies, authentication alignment, bounces, and a small end-to-end sequence before switching all sends. Carry over suppression/unsubscribe lists and automation state so a reconnect neither re-enrolls customers nor duplicates queued messages. Classify bounces from provider evidence; do not infer a provider-wide incident from a single 550.
 
 Key email tools:
 
-| Tool | Fits | MCP |
-|------|----------|:---:|
-| **Customer.io** | Behavior-based automation | ✓ |
-| **Mailchimp** | SMB email marketing | ✓ |
-| **Nitrosend** | AI-native email (sequences via prompts) | ✓ |
-| **Resend** | Developer-first transactional and event-triggered automations | ✓ |
-| **SendGrid** | Transactional email at scale | - |
-| **Kit** | Creator/newsletter focused | ✓ |
+| Tool | Fits |
+|------|----------|
+| **Customer.io** | Behavior-based automation |
+| **Mailchimp** | SMB email marketing |
+| **Nitrosend** | AI-native email (sequences via prompts) |
+| **Resend** | Developer-first transactional and event-triggered automations |
+| **SendGrid** | Transactional email at scale |
+| **Kit** | Creator/newsletter focused |
 
 ---
 
 ## Related Skills
 
 - **copywriting**: For landing pages emails link to
-- **ab-testing**: For testing email elements
-- **popups**: For email capture popups

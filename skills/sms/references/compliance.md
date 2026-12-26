@@ -31,13 +31,7 @@ The opt-in flow must capture all of:
 
 ### Opt-in disclosure template (compliant)
 
-```
-By signing up via text, you agree to receive recurring automated promotional and
-personalized marketing text messages (e.g., cart reminders) from [Brand] at the
-cell number used when signing up. Consent is not a condition of any purchase.
-Reply HELP for help and STOP to cancel. Msg frequency varies. Msg & data rates
-may apply. View [Terms](link) and [Privacy](link).
-```
+> By signing up via text, you agree to receive recurring automated promotional and personalized marketing text messages (e.g., cart reminders) from [Brand] at the cell number used when signing up. Consent is not a condition of any purchase. Reply HELP for help and STOP to cancel. Msg frequency varies. Msg & data rates may apply. View [Terms link] and [Privacy link].
 
 Place this **directly adjacent** to the phone number field and submit button. Do not bury it in a footer.
 
@@ -55,16 +49,12 @@ Time zone is determined by area code, but area codes lie (people move). Major pl
 **STOP variants you must honor**: STOP, END, CANCEL, UNSUBSCRIBE, QUIT, STOPALL, OPTOUT
 
 **STOP response** (after STOP received):
-```
-You're unsubscribed from [Brand] alerts. No more messages will be sent. Reply HELP for help.
-```
+> You're unsubscribed from [Brand] alerts. No more messages will be sent. Reply HELP for help.
 
 **HELP variants**: HELP, INFO
 
 **HELP response**:
-```
-[Brand] alerts: For help, visit [URL] or email [support@brand.com]. Msg & data rates may apply. Reply STOP to cancel.
-```
+> [Brand] alerts: For help, visit [URL] or email [support email]. Msg & data rates may apply. Reply STOP to cancel.
 
 **Critical rules**:
 - Honor STOP **within seconds**, every time, every keyword variant

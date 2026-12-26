@@ -2,7 +2,7 @@
 
 Adapted from a contribution by `@Inflimity`.
 
-> Platform facts below are **as of 2026-10** and sourced from Meta's developer docs (links in [Sources](#sources)). Meta changes pricing and limits often. Check the pricing page before quoting costs to a client.
+> Platform facts below are **as of 2026-10** and sourced from Meta's developer docs (listed in [Sources](#sources)). Meta changes pricing and limits often. Check the pricing page before quoting costs to a client.
 
 ---
 
@@ -55,13 +55,13 @@ Every template is one of three categories. Meta checks the category you pick.
 
 Rules that trip people up:
 
-- **Cart reminders are marketing**, even when the user asked to be reminded. Meta's guidelines list "You left {{items}} in your cart" as a retargeting example.
+- **Cart reminders are marketing**, even when the user asked to be reminded. Meta's guidelines list "You left [items] in your cart" as a retargeting example.
 - **Mixed content becomes marketing.** An order update with a promo code, or a feedback survey with a discount, is a marketing template.
 - **Auto-recategorization.** Since April 9, 2025, a template submitted as utility that Meta judges to be marketing is approved as marketing. Meta also re-reviews approved templates and recategorizes them (usually with 1 day's notice, none for repeat misuse).
 - **Appeals**: you have 60 days from creation or a category change to request review.
 - **Authentication templates** can't contain URLs, media, or emojis.
 
-**Template anatomy**: optional header (text, image, video, document), body with variables like `{{1}}`, optional footer (often the opt-out line), and optional buttons (quick reply, URL, phone, copy-code). Submit realistic sample values for every variable. Vague samples are a common rejection cause.
+**Template anatomy**: optional header (text, image, video, document), body with numbered placeholders (Meta writes each one as a number in double curly brackets), optional footer (often the opt-out line), and optional buttons (quick reply, URL, phone, copy-code). Submit realistic sample values for every variable. Vague samples are a common rejection cause.
 
 ---
 
@@ -196,12 +196,13 @@ How to use it:
 - **Exit**: stop on purchase, opt-out, or 48 hours
 - **Second touch** (optional, 24 hours): only if the first wasn't read or clicked, and hold any discount until here
 
-```text
-Header: [product image]
-Body: Hi {{1}}, it's Acme. You left {{2}} in your cart. We're holding it for you, but stock is limited.
-Footer: Reply STOP to opt out
-Buttons: [URL: Finish checkout] [Quick reply: I have a question]
-```
+> Header: [product image]
+>
+> Body: Hi [first name], it's Acme. You left [item] in your cart. We're holding it for you, but stock is limited.
+>
+> Footer: Reply STOP to opt out
+>
+> Buttons: [URL: Finish checkout] [Quick reply: I have a question]
 
 "I have a question" opens a service window. Route it to the support handoff below.
 
@@ -210,10 +211,9 @@ Buttons: [URL: Finish checkout] [Quick reply: I have a question]
 - **Trigger**: immediately after opt-in, or the first inbound message from an ad
 - **Type**: free-form if they just messaged you (window open), otherwise a marketing template
 
-```text
-Hi {{1}}, welcome to Acme! Here's your code: WELCOME15. What are you shopping for today?
-Buttons: [Skincare] [Haircare] [Just browsing]
-```
+> Hi [first name], welcome to Acme! Here's your code: WELCOME15. What are you shopping for today?
+>
+> Buttons: [Skincare] [Haircare] [Just browsing]
 
 Each button routes to 2-3 product picks with a checkout link. Ask for marketing opt-in here if they came from an ad.
 
@@ -223,10 +223,9 @@ Each button routes to 2-3 product picks with a checkout link. Ask for marketing 
 - **Type**: marketing template
 - **Frequency**: 1-2 marketing sends per month to this segment. More gets you blocks and per-user limit errors
 
-```text
-Hi {{1}}, it's Acme. Your {{2}} usually runs out around now. Want us to set aside a refill?
-Buttons: [Yes, reorder] [Not now] [Stop promotions]
-```
+> Hi [first name], it's Acme. Your [product] usually runs out around now. Want us to set aside a refill?
+>
+> Buttons: [Yes, reorder] [Not now] [Stop promotions]
 
 "Not now" suppresses them for 30 days. "Stop promotions" opts them out.
 
@@ -235,9 +234,7 @@ Buttons: [Yes, reorder] [Not now] [Stop promotions]
 - **Trigger**: a help button, a keyword like "agent," or the bot failing to match twice
 - **Type**: service messages (window open). These are charged from October 1, 2026, so resolve in as few messages as you can
 
-```text
-Got it. Connecting you with someone from our team. Typical reply time is under 10 minutes between 9am and 6pm.
-```
+> Got it. Connecting you with someone from our team. Typical reply time is under 10 minutes between 9am and 6pm.
 
 Pass the cart or order context to the agent so the customer doesn't repeat themselves. Outside staffed hours, say when a person will reply and offer an FAQ list. If the reply goes past 24 hours, you'll need a utility template to answer.
 
@@ -245,16 +242,4 @@ Pass the cart or order context to the agent so the customer doesn't repeat thems
 
 ## Sources
 
-All accessed 2026-10.
-
-- Pricing: https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing
-- Pricing updates for service and utility messages (Oct 2026): https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages
-- Messaging limits: https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits
-- Phone number quality rating: https://www.facebook.com/business/help/896873687365001
-- Template categorization: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization
-- Template pacing: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-pacing
-- Per-user marketing limits (incl. US restriction): https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits/
-- Opt-in: https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in
-- Reply buttons: https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/interactive-reply-buttons-messages
-- List messages: https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/interactive-list-messages
-- Click-to-WhatsApp ads: https://developers.facebook.com/documentation/ads-commerce/marketing-api/ad-creative/messaging-ads/click-to-whatsapp
+Meta's WhatsApp Business Platform documentation and Business Help Center, accessed 2026-10: pricing, non-template message pricing, messaging limits, phone number quality rating, template categorization, template pacing, per-user marketing limits, opt-in, reply buttons, list messages, and click-to-WhatsApp ads. Search those page names in Meta's documentation to check the current figures.

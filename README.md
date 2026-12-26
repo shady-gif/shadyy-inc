@@ -1,46 +1,33 @@
 # Shadyy Inc
 
-Free marketing help for small businesses, inside Claude. Describe what you need in plain words and Claude picks the right skill from the 12 included. There is no account to create, no key to add and nothing to pay.
-
-## Install in Claude Code
-
-```
-/plugin install shadyy-inc --marketplace shady-gif/shadyy-inc
-```
+Free marketing help for small businesses, inside Claude. Describe what you need in plain words and Claude picks the right skill. There is no account to create and nothing to pay.
 
 ## Try asking
 
 - "Here is my offer. Why isn't it selling, and how would you rewrite it?"
 - "Look at my landing page and tell me the first three things to fix."
 - "Write a three-email sequence to win back customers who haven't bought in 90 days."
-- "Version A got 40 orders from 1,000 emails and version B got 52. Is that a real difference?"
+- "Write a WhatsApp message to bring back customers who haven't visited my salon in two months."
 
 ## What it covers
 
-| Goal | Skills |
-|------|--------|
-| Make people want it | offers, pricing, copywriting |
-| Turn visitors into customers | cro, popups |
-| Bring customers back | emails, sms (including WhatsApp), referrals (including reviews) |
-| Decide with evidence | ab-testing, customer-research |
-| Know your business and plan | product-marketing, marketing-ideas |
+| Goal | Skill |
+|------|-------|
+| Make your offer stronger: price framing, bonuses, guarantees, honest urgency | offers |
+| Write or fix the words on a web page | copywriting |
+| Turn more page visitors and form fillers into customers | cro |
+| Plan and write email sequences | emails |
+| Plan and write SMS and WhatsApp messages, and stay within the rules | sms |
 
 The skills advise, write and analyse. They do not send messages, publish pages or spend money.
 
-## What it runs, sends and fetches
+## Your data
 
-The plugin contains only written instructions. It has no scripts, no background hooks, no MCP servers and no tracking. **Nothing is sent to Shadyy Inc.**
-
-When your request calls for it, Claude may:
-
-- **Read public web pages**, such as a page you ask it to review, or public reviews and forum posts when you ask for customer research. This uses Claude's own web tools, so your search words go to the search service or site being read.
-- **Save notes in your project.** Some skills keep your product details in a `.agents/` folder so you don't have to repeat them. Delete it whenever you like.
+The plugin contains only written guidance. **Nothing is sent to Shadyy Inc.** If you ask Claude to look at a web page or look something up, Claude's own web tools do that. Work you ask Claude to save stays in your own project.
 
 Some guides mention outside products, such as email or SMS services. These are optional, need your own account and follow their own terms and prices.
 
-## Privacy
-
-Shadyy Inc receives and keeps none of your data. Read the [Privacy policy](https://github.com/shady-gif/shadyy-inc/blob/main/PRIVACY.md).
+Read the [Privacy policy](https://github.com/shady-gif/shadyy-inc/blob/main/PRIVACY.md).
 
 ## Support
 
