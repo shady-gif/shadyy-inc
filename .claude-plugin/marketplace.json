@@ -1,0 +1,14 @@
+{
+  "name": "shadyy-inc",
+  "description": "Free marketing skills from Shadyy Inc",
+  "owner": {
+    "name": "Shadyy Inc"
+  },
+  "plugins": [
+    {
+      "name": "shadyy-inc",
+      "description": "53 marketing skills for small businesses: write offers, emails, ads and web pages, plan tests, read results, improve SEO, set prices and win back customers.",
+      "source": "./"
+    }
+  ]
+}

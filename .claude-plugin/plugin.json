@@ -1,0 +1,20 @@
+{
+  "name": "shadyy-inc",
+  "displayName": "Shadyy Inc",
+  "description": "53 marketing skills for small businesses: write offers, emails, ads and web pages, plan tests, read results, improve SEO, set prices and win back customers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Shadyy Inc"
+  },
+  "homepage": "https://github.com/shady-gif/shadyy-inc",
+  "repository": "https://github.com/shady-gif/shadyy-inc",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "copywriting",
+    "email",
+    "seo",
+    "ads",
+    "small-business"
+  ]
+}
