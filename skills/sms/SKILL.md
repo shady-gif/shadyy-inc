@@ -279,7 +279,7 @@ Optional Send 2 (24h later): Reminder + best-seller showcase
 - Personalization tokens (with first name vs without)
 - CTA copy ("Shop now" vs "See it" vs "Last chance")
 
-Cross-reference **ab-testing** skill for proper test design and **analytics** for attribution setup.
+Cross-reference **ab-testing** skill for proper test design.
 
 ---
 
@@ -347,8 +347,4 @@ Key SMS tools:
 - **emails**: Sister channel — almost always run together. Email carries the long-form content; SMS carries the urgent nudges.
 - **copywriting**: For SMS copy at scale and the longer-form pages/emails that SMS links to.
 - **popups**: For phone number capture popups on-site.
-- **churn-prevention**: For win-back flows that combine SMS + email.
-- **onboarding**: For post-signup SMS milestone nudges.
-- **analytics**: For attribution and RPS measurement.
 - **ab-testing**: For SMS-specific test design.
-- **lead-magnets**: For incentivizing opt-in (the "10% off for joining" offer).

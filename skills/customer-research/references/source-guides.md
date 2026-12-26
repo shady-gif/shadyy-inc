@@ -316,7 +316,7 @@ SparkToro is a behavioral audience research tool. Instead of mining individual p
 ### Key Queries to Run
 
 **By competitor:**
-- "People who follow @competitor" — reveals shared audience affinities
+- "People who follow `@competitor`" — reveals shared audience affinities
 - "People who visit competitor.com" — shows what else they consume
 
 **By audience description:**

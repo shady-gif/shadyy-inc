@@ -1,6 +1,6 @@
 ---
 name: cro
-description: "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or element: landing and pricing pages, lead forms, or a URL shared for feedback. For signup flows, see signup. For activation, see onboarding. For popups, see popups. For running the test, see ab-testing."
+description: "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or element: landing and pricing pages, lead forms, or a URL shared for feedback. For popups, see popups. For running the test, see ab-testing."
 metadata:
   version: 2.2.1
 ---
@@ -190,7 +190,6 @@ When recommending experiments, consider tests for:
 
 ## Related Skills
 
-- **signup**: If the issue is in the signup process itself
 - **popups**: If considering popups as part of the strategy
 - **copywriting**: If the page needs a complete copy rewrite
 - **ab-testing**: To properly test recommended changes
@@ -199,6 +198,6 @@ When recommending experiments, consider tests for:
 
 ## Form Optimization
 
-When enrichment controls the next step after a lead form, use the [revops inbound-routing playbook](../revops/references/inbound-routing.md): preserve valid submissions, bound the lookup wait, and provide a useful fallback when qualification is unknown.
+When enrichment controls the next step after a lead form, preserve valid submissions, bound the lookup wait, and provide a useful fallback when qualification is unknown.
 
 For detailed form CRO guidance — including field optimization, multi-step forms, error handling, and form-specific experiments — see [references/form.md](references/form.md).

@@ -447,7 +447,6 @@ Ideas to A/B test with expected outcomes
 
 ## Related Skills
 
-- **lead-magnets**: For planning lead magnets to promote via popups
 - **cro**: For optimizing the form inside the popup and the page around it
 - **emails**: For what happens after popup conversion
 - **ab-testing**: For testing popup variations

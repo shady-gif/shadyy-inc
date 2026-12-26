@@ -1,6 +1,6 @@
 ---
 name: emails
-description: "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake 'Re:' subject lines. For cold outreach, see cold-email. For in-app onboarding, see onboarding. For texts, see sms."
+description: "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake 'Re:' subject lines. For texts, see sms."
 metadata:
   version: 2.2.4
 ---
@@ -361,10 +361,6 @@ Key email tools:
 
 ## Related Skills
 
-- **lead-magnets**: For planning lead magnets that feed into nurture sequences
-- **churn-prevention**: For cancel flows, save offers, and dunning strategy (email supports this)
-- **onboarding**: For in-app onboarding (email supports this)
 - **copywriting**: For landing pages emails link to
 - **ab-testing**: For testing email elements
 - **popups**: For email capture popups
-- **revops**: For lifecycle stages that trigger email sequences

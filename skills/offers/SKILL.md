@@ -1,6 +1,6 @@
 ---
 name: offers
-description: "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B; for self-serve SaaS, read pricing first. For price and tiers, see pricing. For the page, see copywriting. For the launch, see launch. For sales collateral, see sales-enablement."
+description: "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B; for self-serve SaaS, read pricing first. For price and tiers, see pricing. For the page, see copywriting."
 metadata:
   version: 1.0.6
 ---
@@ -20,7 +20,7 @@ If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or 
 
 **The offer is the thing, not the page.** Better copy on a weak offer compounds slowly. A stronger offer with average copy converts immediately. Most "we need better copy" requests are actually "we need a better offer" requests in disguise.
 
-This skill exists because the other skills handle the *expression* of an offer — `copywriting` writes the sales page, `cro` optimizes the conversion path, `pricing` sets the tier structure, `launch` orchestrates the moment, `paywalls` shapes the upgrade prompt. None of them ask the deeper question: **is the offer underneath any of that actually good?**
+This skill exists because the other skills handle the *expression* of an offer — `copywriting` writes the sales page, `cro` optimizes the conversion path, and `pricing` sets the tier structure. None of them ask the deeper question: **is the offer underneath any of that actually good?**
 
 ### When this skill matters
 
@@ -148,8 +148,4 @@ Use specific numbers, named customers, concrete outcomes, real timelines. Specif
 - **pricing** — for price levels, tier structure, value metric, packaging, freemium
 - **copywriting** — for the page that presents the offer
 - **cro** — for optimizing the conversion path the offer travels through
-- **launch** — for the moment you ship the offer
-- **paywalls** — for in-app upgrade-prompt versions of an offer
-- **sales-enablement** — for the deck and one-pager that carry the offer into a sales conversation
 - **emails** — for the email sequence that warms up the offer
-- **marketing-psychology** — for the cognitive biases that make offers land or bounce

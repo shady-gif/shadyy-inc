@@ -1,6 +1,6 @@
 ---
 name: pricing
-description: "When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, pricing pages. For in-app upgrade screens, see paywalls. For offers on services, courses, and high-ticket B2B, see offers."
+description: "When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, pricing pages. For offers on services, courses, and high-ticket B2B, see offers."
 metadata:
   version: 2.1.8
 ---
@@ -249,7 +249,7 @@ When someone wants to audit an existing pricing *page* for **clarity, transparen
 
 **Fast check — the "paste test":** give the pricing URL to a browsing-capable AI (Perplexity, ChatGPT with search, Claude with web) — or paste the rendered page text — and ask "what are the plans and prices?" A clean miss means agents fetching your page will struggle too (a heuristic, not proof every agent fails).
 
-The AI-readiness fixes are usually high-impact, low-effort (put prices in text, add `Offer` schema). Hand implementation to **schema** (Product/Offer JSON-LD) and **ai-seo** (extractability, AI-bot access, `llms.txt`).
+The AI-readiness fixes are usually high-impact, low-effort (put prices in text, add `Offer` schema). A developer can add the schema as Product/Offer JSON-LD.
 
 **For the full 10-dimension rubric, scoring, and report template:** See [references/pricing-page-teardown.md](references/pricing-page-teardown.md). *(AI-agent-readiness lens adapted from Kyle Poyar / Growth Unhinged.)*
 
@@ -286,12 +286,6 @@ The AI-readiness fixes are usually high-impact, low-effort (put prices in text, 
 
 ## Related Skills
 
-- **churn-prevention**: For cancel flows, save offers, and reducing revenue churn
 - **cro**: For optimizing pricing page conversion
-- **ai-seo**: For making the pricing page extractable/citable by AI (the teardown's AI-agent-readiness axis)
-- **schema**: For Product/Offer structured data so machines can read your tiers and prices
 - **copywriting**: For pricing page copy
-- **marketing-psychology**: For pricing psychology principles
 - **ab-testing**: For testing pricing changes
-- **revops**: For deal desk processes and pipeline pricing
-- **sales-enablement**: For proposal templates and pricing presentations
